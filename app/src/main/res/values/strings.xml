@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMARIZE Messages</string>
+    <string name="app_full_name">AMARIZE SMS Messages</string>
+
+    <!-- Permissions & Default SMS Role -->
+    <string name="default_sms_banner_title">Set as Default SMS App</string>
+    <string name="default_sms_banner_body">AMARIZE Messages needs the Default SMS role to send, receive, and manage SMS &amp; MMS.</string>
+    <string name="set_as_default">Set Default</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="permissions_needed_title">Permissions Required</string>
+    <string name="permissions_needed_body">SMS, Contacts, Phone State, and Notifications permissions power messaging, SIM selection, and custom alerts.</string>
+
+    <!-- Home & Navigation -->
+    <string name="tab_all">All</string>
+    <string name="tab_archived">Archived</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_hidden_messages">Hidden Messages</string>
+    <string name="hidden_box_default_name">Hidden Box</string>
+    <string name="new_message">New message</string>
+    <string name="search_hint">Search messages, contacts, numbers…</string>
+    <string name="advanced_search">Advanced Search</string>
+    <string name="settings">Settings</string>
+    <string name="no_conversations">No conversations yet</string>
+    <string name="no_conversations_subtitle">Tap the compose button to start a new SMS or MMS thread, or sync existing messages.</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="syncing_messages">Syncing messages…</string>
+    <string name="uncategorized_thread">Uncategorized</string>
+
+    <!-- Chat & Composer -->
+    <string name="type_message">Text message</string>
+    <string name="send">Send</string>
+    <string name="attach_media">Attach media</string>
+    <string name="quick_replies">Quick replies</string>
+    <string name="copy_otp">Copy OTP: %1$s</string>
+    <string name="otp_copied">OTP copied to clipboard</string>
+    <string name="delay_sending_countdown">Sending in %1$ds…</string>
+    <string name="undo_edit">Undo / Edit</string>
+    <string name="send_now">Send Now</string>
+    <string name="suspicious_link_warning">Suspicious link detected — verify before opening</string>
+    <string name="spam_warning">Possible spam or suspicious message</string>
+
+    <!-- Message Types & Delivery Status -->
+    <string name="status_sending">Sending</string>
+    <string name="status_sent">Sent</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_draft">Draft</string>
+    <string name="delivery_delivered">Delivered</string>
+    <string name="delivery_pending">Delivery pending</string>
+    <string name="delivery_failed">Delivery failed</string>
+
+    <!-- Selection Actions -->
+    <string name="selected_count">%1$d selected</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="move_to_category">Move to category</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="block_sender">Block</string>
+    <string name="hide">Hide</string>
+    <string name="unhide">Unhide</string>
+    <string name="delete">Delete</string>
+    <string name="favorite">Favorite</string>
+    <string name="remind_later">Remind me</string>
+    <string name="copy">Copy</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_appearance">Appearance &amp; Customization</string>
+    <string name="settings_privacy">Privacy &amp; Security</string>
+    <string name="settings_notifications">Notifications &amp; Sounds</string>
+    <string name="settings_hidden_box">Hidden Box</string>
+    <string name="settings_categories">Category Management</string>
+    <string name="settings_sending">Messages &amp; Sending</string>
+    <string name="settings_delivery_reports">Delivery Reports</string>
+    <string name="settings_sim">SIM Cards</string>
+    <string name="settings_blocking">Blocking &amp; Spam</string>
+    <string name="settings_backup">Backup &amp; Restore</string>
+    <string name="settings_about">About App</string>
+
+    <!-- About -->
+    <string name="about_company">AMARIZE creative&amp;tech</string>
+    <string name="about_email">amarize07@gmail.com</string>
+    <string name="about_architecture_title">Message Handling Architecture</string>
+    <string name="about_architecture_body">AMARIZE Messages uses Dual Persistence with Safe Deletion:\n\n• Android Telephony Provider (content://sms, content://mms) is the official source of truth. Every incoming and outgoing message is written to the system provider first so your messages remain intact even if the app is uninstalled.\n\n• Local Room Database stores a synchronized copy alongside app features (categories, auto-rules, hidden vault, favorites, reminders, blocked items, and custom notifications) under strict Mutex coordination.\n\n• Safe Trash Protection: Deleting a message, conversation, or old messages moves them into the Trash bin only. Messages are NEVER deleted from the Android system provider unless you delete them permanently from Trash or empty the Trash.\n\n• No Auto-Delete: The app never deletes messages automatically.\n\n• Message TYPE (Inbox, Outbox, Sent, Failed) is strictly separated from network Delivery STATUS so messages never get stuck waiting for carrier reports.</string>
+
+    <!-- Biometric / PIN -->
+    <string name="unlock_hidden_box">Unlock Hidden Box</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="use_biometric">Use Fingerprint / Biometric</string>
+    <string name="wrong_pin">Incorrect PIN</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+
+    <!-- Dates & Navigation -->
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="scroll_to_latest">Scroll to latest</string>
+
+    <!-- Message Bubble Menu & Details -->
+    <string name="select_all">Select all</string>
+    <string name="copy_text">Copy text</string>
+    <string name="select_text">Select text</string>
+    <string name="forward">Forward</string>
+    <string name="share">Share</string>
+    <string name="star_message">Star message</string>
+    <string name="unstar_message">Unstar message</string>
+    <string name="reminder">Reminder</string>
+    <string name="view_details">View details</string>
+    <string name="message_details">Message details</string>
+    <string name="text_copied">Text copied</string>
+    <string name="detail_type">Type</string>
+    <string name="detail_from_to">Number</string>
+    <string name="detail_date">Date &amp; time</string>
+    <string name="detail_status">Status</string>
+    <string name="message_type_sms">Text message (SMS)</string>
+    <string name="message_type_mms">Multimedia message (MMS)</string>
+    <string name="multi_select_mode">Select multiple</string>
+    <string name="starred_messages">Starred Messages</string>
+    <string name="no_starred_messages">No starred messages yet</string>
+    <string name="no_starred_messages_subtitle">Tap any message inside a chat and choose Star message to save it here.</string>
+    <string name="search_in_chat">Search in conversation…</string>
+    <string name="previous_match">Previous match</string>
+    <string name="next_match">Next match</string>
+
+    <!-- Composer + Menu, Schedule Sending & Contacts -->
+    <string name="add_options">Add</string>
+    <string name="attachment">Attachment</string>
+    <string name="schedule_sending">Schedule sending</string>
+    <string name="contacts">Contacts</string>
+    <string name="pick_contact">Select contact</string>
+    <string name="search_contacts">Search contacts…</string>
+    <string name="no_contacts_found">No contacts found (check Contacts permission)</string>
+    <string name="scheduled_message_title">Schedule sending</string>
+    <string name="schedule_date">Date</string>
+    <string name="schedule_time">Time</string>
+    <string name="schedule_confirm">Schedule</string>
+    <string name="schedule_future_error">Please select a future date and time</string>
+    <string name="schedule_empty_error">Enter a message or attach media first</string>
+    <string name="scheduled_banner_count">%1$d scheduled message(s)</string>
+    <string name="scheduled_toast_saved">Message scheduled</string>
+    <string name="scheduled_for_time">Scheduled: %1$s</string>
+
+    <!-- Auto-Forward & Forwarding History -->
+    <string name="auto_forward">Auto-forward</string>
+    <string name="auto_forward_dialog_title">Auto-forward messages</string>
+    <string name="auto_forward_start_datetime">Start date &amp; time</string>
+    <string name="auto_forward_stop_datetime">Stop date &amp; time</string>
+    <string name="auto_forward_recipient">Recipient phone number</string>
+    <string name="auto_forward_note">When saved, any new incoming message to this conversation will be automatically forwarded to the selected number. You can stop auto-forwarding at any time from this dialog or from Settings.</string>
+    <string name="auto_forward_limit_note">Limits: up to %1$d messages per chat, max duration %2$d month(s).</string>
+    <string name="auto_forward_active_badge">Auto-forward active</string>
+    <string name="auto_forward_stop_button">Stop forwarding</string>
+    <string name="auto_forward_saved_toast">Auto-forward activated</string>
+    <string name="auto_forward_stopped_toast">Auto-forward stopped</string>
+    <string name="auto_forward_error_invalid_number">Please enter a valid recipient phone number</string>
+    <string name="auto_forward_error_same_number">Recipient cannot be the same as this conversation number</string>
+    <string name="auto_forward_error_time_order">Stop time must be after start time</string>
+    <string name="auto_forward_error_max_duration">Maximum allowed duration is %1$d month(s)</string>
+    <string name="choose_date">Choose date</string>
+    <string name="choose_time">Choose time</string>
+    <string name="settings_auto_forward">Auto-forward</string>
+    <string name="settings_auto_forward_subtitle">%1$d active conversation(s)</string>
+    <string name="settings_forwarding_history">Forwarding history</string>
+    <string name="settings_forwarding_history_subtitle">View all forwarded chats &amp; details</string>
+    <string name="auto_forward_max_messages_label">Max forwarded messages per chat</string>
+    <string name="auto_forward_max_duration_label">Max auto-forward duration</string>
+    <string name="duration_1_month">1 month</string>
+    <string name="duration_2_months">2 months</string>
+    <string name="duration_3_months">3 months</string>
+    <string name="stop">Stop</string>
+    <string name="stop_all">Stop all</string>
+    <string name="remaining_days_hours">%1$dd %2$dh remaining</string>
+    <string name="no_active_auto_forwards">No active auto-forwarding chats</string>
+    <string name="no_forwarding_history">No forwarding history yet</string>
+    <string name="forwarding_details_title">Forwarding details</string>
+    <string name="detail_started_at">Started at</string>
+    <string name="detail_remaining_time">Remaining time</string>
+    <string name="detail_stopped_at">Stopped at</string>
+    <string name="detail_forwarded_count">Forwarded messages</string>
+    <string name="detail_forwarded_to">Forwarded to</string>
+    <string name="status_active">Active</string>
+    <string name="status_still_running">Still active</string>
+    <string name="reason_user_stopped">Stopped manually</string>
+    <string name="reason_expired">Duration ended</string>
+    <string name="reason_limit_reached">Message limit reached</string>
+    <string name="reason_all_stopped">Stopped via Stop all</string>
+    <string name="messages_forwarded_progress">%1$d / %2$d msgs</string>
+
+    <!-- Failed Message Actions, Drafts & Failure Alerts -->
+    <string name="resend">Resend</string>
+    <string name="edit">Edit</string>
+    <string name="failed_message_options">Message failed options</string>
+    <string name="draft_prefix">[Draft]</string>
+    <string name="failed_prefix">Failed:</string>
+    <string name="notification_send_failed_title">Message not sent</string>
+    <string name="notification_send_failed_body">Failed to send message to %1$s. Tap to retry.</string>
+    <string name="status_received">Received</string>
+    <string name="new_message_to_hint">To (Name or phone number)</string>
+    <string name="add_recipient">Add recipient</string>
+    <string name="remove_recipient">Remove recipient</string>
+    <string name="add_number_option">Add \"%1$s\"</string>
+    <string name="mms_attachment_selected">MMS attachment selected</string>
+    <string name="clear_attachment">Clear attachment</string>
+    <string name="sent_to_multiple_toast">Sent to %1$d recipients</string>
+    <string name="sent_partial_multiple_toast">Sent to %1$d of %2$d recipients</string>
+    <string name="recipients_count_label">%1$d recipients selected</string>
+
+    <!-- Notifications -->
+    <string name="notification_action_reply">Reply</string>
+    <string name="notification_action_mark_read">Mark as read</string>
+    <string name="notification_private_message_title">New private message</string>
+    <string name="notification_hidden_content_body">New message received</string>
+    <string name="notification_reminder_title">Reminder: %1$s</string>
+    <string name="channel_messages_name">Messages</string>
+    <string name="channel_silent_name">Muted &amp; Silent Messages</string>
+    <string name="channel_reminders_name">Message Reminders</string>
+    <string name="channel_failed_name">Failed Messages</string>
+    <string name="channel_custom_name">Custom Message Alert</string>
+
+    <!-- Settings & Sub-screens -->
+    <string name="back">Back</string>
+    <string name="theme_mode">Theme Mode</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="accent_color">App Accent Color</string>
+    <string name="font_size">Font Size</string>
+    <string name="font_small">Small</string>
+    <string name="font_normal">Normal</string>
+    <string name="font_large">Large</string>
+    <string name="font_extra_large">Extra Large</string>
+    <string name="language_direction">Language &amp; Direction (RTL / LTR)</string>
+    <string name="privacy_lockscreen_preview">Lockscreen message preview</string>
+    <string name="privacy_otp_detection">OTP code recognition &amp; quick copy</string>
+    <string name="privacy_suspicious_link">Suspicious link warning</string>
+    <string name="privacy_spam_detection">Spam message detection</string>
+    <string name="notif_global">Global notifications</string>
+    <string name="notif_vibrate">Vibrate on alert</string>
+    <string name="notif_unread_counters">Show unread counters</string>
+    <string name="notif_preview_text">Show preview text</string>
+    <string name="notif_global_tone">Global Tone</string>
+    <string name="notif_sender_tones">Sender Tones (%1$d)</string>
+    <string name="hidden_enable">Enable Hidden Box</string>
+    <string name="hidden_show_in_bar">Show Hidden Vault in Home Category Bar</string>
+    <string name="hidden_bar_hint">Hidden from home bar: tap the app name 3 times on the Home screen top bar to open.</string>
+    <string name="hidden_pin_lock">PIN Lock</string>
+    <string name="hidden_biometric_unlock">Fingerprint / Biometric Unlock</string>
+    <string name="hidden_rename_button">Rename (%1$s)</string>
+    <string name="hidden_open_vault">Open Vault</string>
+    <string name="settings_categories_subtitle">Create, reorder, colors, auto-rules &amp; excluded senders</string>
+    <string name="sending_delay_toggle">Delay Sending (Undo before dispatch)</string>
+    <string name="sending_delay_duration">Delay duration</string>
+    <string name="seconds_short">%1$ds</string>
+    <string name="auto_reply_title">Auto Reply</string>
+    <string name="auto_reply_active_status">Active • Cooldown %1$dm</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="configure">Configure</string>
+    <string name="delivery_reports_toggle">Request Delivery Reports (SMS)</string>
+    <string name="delivery_reports_hint">Shows optional network delivery status separately from Sent status when carrier supports it.</string>
+    <string name="sim_single_active">Single SIM / Default system SIM active</string>
+    <string name="sim_system_default">Ask / System Default</string>
+    <string name="blocking_subtitle">%1$d blocked sender(s)</string>
+    <string name="backup_subtitle">Independent XML Messages &amp; JSON App Config backups</string>
+    <string name="set_hidden_pin_title">Set Hidden Box PIN</string>
+    <string name="pin_hint_4_digits">PIN (4+ digits)</string>
+    <string name="rename_hidden_box_title">Rename Hidden Box</string>
+    <string name="auto_reply_dialog_title">Auto Reply Settings</string>
+    <string name="auto_reply_enable_switch">Enable Auto Reply</string>
+    <string name="auto_reply_message_label">Reply message</string>
+    <string name="auto_reply_cooldown_label">Min interval per sender (minutes)</string>
+    <string name="auto_reply_schedule_switch">Schedule hours only</string>
+    <string name="auto_reply_start_hour_label">Start hr (0-23)</string>
+    <string name="auto_reply_end_hour_label">End hr (0-23)</string>
+    <string name="block_input_hint">Number or Sender ID</string>
+    <string name="block_action">Block</string>
+    <string name="unblock_action">Unblock</string>
+    <string name="sender_overrides_title">Per-Sender Notification Overrides</string>
+    <string name="sender_overrides_empty">No custom sender overrides yet. Open any conversation and tap the bell icon to customize its ringtone or mute state.</string>
+    <string name="sender_override_muted">Muted</string>
+    <string name="sender_override_custom">Custom Alert</string>
+    <string name="remove_override">Remove override</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_xml_title">1. Messages Backup (XML)</string>
+    <string name="backup_xml_description">Manual export &amp; import of SMS &amp; MMS messages in standard &lt;smses&gt; XML format compatible with SMS Backup &amp; Restore. Restores into Android Telephony Provider with duplicate protection. Contains messages only.</string>
+    <string name="backup_export_xml">Export XML</string>
+    <string name="backup_import_xml">Import XML</string>
+    <string name="backup_json_title">2. App Configuration Backup (JSON)</string>
+    <string name="backup_json_description">Completely separate manual backup for categories, auto-rules, custom notifications, appearance, quick replies, and privacy-protected HMAC fingerprints for hidden/pinned items. Never contains message text or raw phone numbers.</string>
+    <string name="backup_export_json">Export JSON</string>
+    <string name="backup_import_json">Import JSON</string>
+    <string name="backup_xml_exported">Exported %1$d SMS/MMS messages to XML.</string>
+    <string name="backup_xml_export_failed">XML export failed: %1$s</string>
+    <string name="backup_xml_invalid">Invalid XML backup</string>
+    <string name="backup_json_exported">Exported App Configuration JSON with SHA-256 integrity.</string>
+    <string name="backup_json_export_failed">Config export failed: %1$s</string>
+    <string name="backup_json_invalid">Invalid or corrupted config backup</string>
+    <string name="restore_xml_title">Restore XML Messages</string>
+    <string name="restore_xml_verified">Verified XML file: %1$d SMS, %2$d MMS.</string>
+    <string name="restore_sms_option">Restore SMS (%1$d)</string>
+    <string name="restore_mms_option">Restore MMS (%1$d)</string>
+    <string name="restore_now">Restore Now</string>
+    <string name="restore_xml_done">Restored %1$d SMS, %2$d MMS. Skipped %3$d duplicates.</string>
+    <string name="restore_config_title">Restore App Configuration</string>
+    <string name="restore_config_verified">Integrity Verified (SHA-256 ✓)</string>
+    <string name="restore_cats_rules_option">Categories &amp; Rules (%1$d / %2$d)</string>
+    <string name="restore_notifs_option">Notification Overrides (%1$d)</string>
+    <string name="restore_appearance_option">Appearance, Sending &amp; General Settings</string>
+    <string name="restore_flags_option">Pins, Archives &amp; Hidden Flags (%1$d)</string>
+    <string name="restore_selected">Restore Selected</string>
+    <string name="restore_config_done">App configuration restored successfully.</string>
+    <string name="restore_error_msg">Restore error: %1$s</string>
+
+    <!-- Categories & Hidden Vault -->
+    <string name="category_new">New Category</string>
+    <string name="category_edit">Edit Category</string>
+    <string name="category_subcategory_of">Sub-category of %1$s</string>
+    <string name="category_alerts_on">Alerts ON</string>
+    <string name="category_alerts_muted">Alerts Muted</string>
+    <string name="category_add_rule">+ Auto-Rule</string>
+    <string name="category_excluded_title">Excluded Senders (Bypass Auto-Rules)</string>
+    <string name="category_excluded_hint">Phone or Sender ID</string>
+    <string name="category_exclude_action">Exclude</string>
+    <string name="category_delete_title">Delete \"%1$s\"?</string>
+    <string name="category_delete_body">No messages or conversations will be deleted. All conversations in this category will safely return to All or the parent category.</string>
+    <string name="category_name_label">Category Name</string>
+    <string name="category_color_label">Color</string>
+    <string name="category_parent_label">Parent Category (Optional)</string>
+    <string name="category_parent_none">None</string>
+    <string name="category_notif_enabled">Notifications enabled</string>
+    <string name="category_show_badge">Show unread badge</string>
+    <string name="category_show_content">Show content in alerts</string>
+    <string name="category_custom_tone">Custom Notification Tone</string>
+    <string name="category_custom_tone_set">Custom Tone Set ✓</string>
+    <string name="category_rule_title">Auto-Rule for %1$s</string>
+    <string name="rule_type_number">Number</string>
+    <string name="rule_type_sender_id">Sender ID</string>
+    <string name="rule_type_text">Text</string>
+    <string name="rule_pattern_label">Match value / keyword</string>
+    <string name="rule_apply_existing">Apply to existing conversations</string>
+    <string name="hidden_chats_tab">Hidden Chats (%1$d)</string>
+    <string name="hidden_chats_empty">No hidden conversations</string>
+    <string name="hidden_messages_empty">No individually hidden messages</string>
+    <string name="restore_action">Restore</string>
+
+    <!-- Font Slider -->
+    <string name="font_size_preview_sample">Sample message text — مرحباً، هذا نص تجريبي</string>
+    <string name="font_size_reset">Reset</string>
+    <string name="font_size_percent">%1$d%%</string>
+
+    <!-- Backup Stats -->
+    <string name="backup_stats_title">Current Messages Overview</string>
+    <string name="backup_total_messages">Total Messages</string>
+    <string name="backup_total_conversations">Total Conversations</string>
+    <string name="backup_stats_subtitle">%1$d messages • %2$d conversations</string>
+    <string name="backup_trash_note">%1$d message(s) currently in Trash</string>
+
+    <!-- Delete Options, Trash & Old Messages -->
+    <string name="settings_delete_options">Delete Options</string>
+    <string name="trash_title">Trash</string>
+    <string name="trash_subtitle">%1$d message(s) in Trash</string>
+    <string name="trash_count_subtitle">%1$d message(s)</string>
+    <string name="trash_notice_banner">Items here are kept safely and are not deleted from Android until you delete them permanently or empty Trash.</string>
+    <string name="trash_empty_title">Trash is empty</string>
+    <string name="trash_empty_subtitle">Deleted messages and old messages cleaned up manually are kept here so you can restore or export them anytime.</string>
+    <string name="trash_export_xml">Export Trash (XML)</string>
+    <string name="trash_export_success">Exported %1$d trashed message(s) to XML.</string>
+    <string name="trash_restore_all">Restore All</string>
+    <string name="trash_restored_toast">Restored %1$d message(s)</string>
+    <string name="trash_empty">Empty Trash</string>
+    <string name="trash_delete_permanently">Delete Forever</string>
+    <string name="trash_empty_warning_title">Empty Trash permanently?</string>
+    <string name="trash_empty_warning_body">This will permanently delete %1$d message(s) from both the app and the Android system database. This cannot be undone.\n\nWe recommend exporting a Trash XML backup first.</string>
+    <string name="trash_export_first">Export XML First</string>
+    <string name="trash_empty_confirm">Empty Permanently</string>
+    <string name="trash_delete_selected_title">Delete selected permanently?</string>
+    <string name="trash_delete_selected_body">%1$d selected message(s) will be permanently deleted from the app and system database. This cannot be undone.</string>
+    <string name="trash_deleted_permanently_toast">Permanently deleted %1$d message(s)</string>
+    <string name="moved_to_trash_toast">Moved to Trash</string>
+    <string name="old_messages_section">Old Messages Cleanup</string>
+    <string name="old_messages_no_auto_note">Messages deleted here are moved to Trash safely. This app does not provide automatic deletion.</string>
+    <string name="delete_by_year">Delete messages by year</string>
+    <string name="delete_by_year_subtitle">Choose a specific year to move its messages to Trash</string>
+    <string name="delete_by_year_dialog_title">Select year</string>
+    <string name="delete_by_year_empty">No messages available to filter by year.</string>
+    <string name="year_message_count">%1$d — %2$d message(s)</string>
+    <string name="delete_by_year_confirm_title">Move %1$d messages to Trash?</string>
+    <string name="delete_by_year_confirm_body">%1$d message(s) from %2$d will be moved to Trash. You can restore or export them from Trash later.</string>
+    <string name="delete_older_than_latest_label">Delete messages older than the latest:</string>
+    <string name="keep_latest_option">%1$d msgs</string>
+    <string name="delete_older_confirm_title">Keep latest %1$d messages?</string>
+    <string name="delete_older_confirm_body">%1$d older message(s) will be moved to Trash. The newest %2$d messages remain untouched.</string>
+    <string name="no_older_messages_toast">You have %1$d or fewer messages — nothing to move.</string>
+    <string name="moved_count_to_trash_toast">Moved %1$d message(s) to Trash</string>
+    <string name="move_to_trash_action">Move to Trash</string>
+
+    <!-- Blocking & Spam (Samsung style) -->
+    <string name="blocked_contacts_title">Blocked contacts</string>
+    <string name="blocked_contacts_subtitle">%1$d blocked number(s)</string>
+    <string name="blocked_contacts_empty">No blocked contacts</string>
+    <string name="blocked_messages_title">Blocked messages &amp; chats</string>
+    <string name="blocked_messages_subtitle">%1$d conversation(s) • %2$d message(s)</string>
+    <string name="blocked_tab_conversations">Conversations (%1$d)</string>
+    <string name="blocked_tab_messages">Messages (%1$d)</string>
+    <string name="blocked_conversations_empty">No blocked conversations</string>
+    <string name="blocked_messages_empty">No blocked messages</string>
+    <string name="blocked_restored_toast">Restored and unblocked</string>
+    <string name="blocked_unblocked_toast">Sender unblocked</string>
+
+    <!-- About: Usage Guide -->
+    <string name="about_architecture_short">Message Handling</string>
+    <string name="usage_guide_title">Usage Guide</string>
+    <string name="usage_guide_body">• Categories &amp; Auto-Rules: Create custom categories with colors and automatic rules by number, sender ID, or keyword. Long-press any chat on Home to move it manually.\n\n• Hidden Box: Enable it in Settings to lock private chats with PIN or biometrics. If hidden from the Home bar, tap the app name 3 times on the top bar to open it.\n\n• Delay &amp; Schedule Sending: Turn on Delay Sending to undo mistakes before dispatch, or tap the + button inside a chat to schedule a message for later.\n\n• Auto-Forward: Open a chat menu to forward new incoming messages to another number within your configured message and duration limits. Manage or stop rules from the single Auto-Forward card in Settings.\n\n• Blocking &amp; Spam: Manage blocked numbers separately from blocked messages &amp; conversations. Select blocked items to restore, unblock the sender, or move them to Trash.\n\n• Trash &amp; Old Messages: Normal deletion and old-message cleanup (by year or beyond the latest 1000/3000/5000 messages) always move messages to Trash first. From Trash you can restore, export as XML, or permanently delete.\n\n• Backup &amp; Restore: Export/import messages as standard XML (compatible with SMS Backup &amp; Restore) and app settings separately as integrity-checked JSON.\n\n• Smart Search &amp; OTP: Enable OTP detection in Privacy to get one-tap copy chips, and use Advanced Search to filter by sender, category, date, attachments, links, or read state.</string>
+
+    <!-- Category XML Export & Unified Sender Rule Picker -->
+    <string name="category_export_xml">Export XML</string>
+    <string name="category_export_xml_success">Exported %1$d message(s) from \"%2$s\" to XML.</string>
+    <string name="category_export_xml_empty">No messages in \"%1$s\" to export.</string>
+    <string name="rule_type_sender">Sender Name or Number</string>
+    <string name="rule_sender_search_hint">Type sender name/number or pick contacts</string>
+    <string name="rule_add_manual_sender">Add \"%1$s\"</string>
+    <string name="rule_no_matching_senders">No matching contacts or senders</string>
+
+    <!-- Hidden Box Extras -->
+    <string name="hidden_ringtone_button">Hidden Box Tone</string>
+    <string name="hidden_ringtone_set">Custom Hidden Box Tone ✓</string>
+    <string name="hidden_ringtone_clear">Reset tone</string>
+    <string name="hidden_show_preview">Show preview text in notifications</string>
+    <string name="hidden_disable_confirm_title">Disable Hidden Box?</string>
+    <string name="hidden_disable_confirm_body">Disabling Hidden Box will make %1$d hidden conversation(s) and %2$d hidden message(s) visible normally again.</string>
+    <string name="hidden_disable_confirm_action">Disable &amp; Unhide All</string>
+    <string name="hidden_unhidden_toast">Hidden Box disabled — restored %1$d conversation(s) and %2$d message(s)</string>
+</resources>

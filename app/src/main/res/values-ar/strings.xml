@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMARIZE Messages</string>
+    <string name="app_full_name">AMARIZE SMS Messages</string>
+
+    <!-- الصلاحيات وتطبيق الرسائل الافتراضي -->
+    <string name="default_sms_banner_title">تعيين كتطبيق الرسائل الافتراضي</string>
+    <string name="default_sms_banner_body">يحتاج تطبيق AMARIZE Messages إلى دور تطبيق الرسائل الافتراضي لإرسال واستقبال وإدارة رسائل SMS و MMS.</string>
+    <string name="set_as_default">تعيين كافتراضي</string>
+    <string name="grant_permissions">منح الصلاحيات</string>
+    <string name="permissions_needed_title">الصلاحيات المطلوبة</string>
+    <string name="permissions_needed_body">صلاحيات الرسائل وجهات الاتصال وحالة الهاتف والإشعارات ضرورية للرسائل واختيار الشريحة والتنبيهات المخصصة.</string>
+
+    <!-- الشاشة الرئيسية والتنقل -->
+    <string name="tab_all">الكل</string>
+    <string name="tab_archived">المؤرشفة</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="tab_hidden_messages">الرسائل المخفية</string>
+    <string name="hidden_box_default_name">الصندوق الخفي</string>
+    <string name="new_message">رسالة جديدة</string>
+    <string name="search_hint">ابحث في الرسائل، جهات الاتصال، الأرقام…</string>
+    <string name="advanced_search">البحث المتقدم</string>
+    <string name="settings">الإعدادات</string>
+    <string name="no_conversations">لا توجد محادثات بعد</string>
+    <string name="no_conversations_subtitle">اضغط على زر إنشاء رسالة لبدء محادثة جديدة أو قم بمزامنة رسائل الجهاز.</string>
+    <string name="sync_now">مزامنة الآن</string>
+    <string name="syncing_messages">جاري مزامنة الرسائل…</string>
+    <string name="uncategorized_thread">غير مصنفة</string>
+
+    <!-- المحادثة والكتابة -->
+    <string name="type_message">رسالة نصية</string>
+    <string name="send">إرسال</string>
+    <string name="attach_media">إرفاق وسائط</string>
+    <string name="quick_replies">الردود السريعة</string>
+    <string name="copy_otp">نسخ رمز التحقق: %1$s</string>
+    <string name="otp_copied">تم نسخ رمز التحقق</string>
+    <string name="delay_sending_countdown">سيتم الإرسال خلال %1$d ث…</string>
+    <string name="undo_edit">تراجع / تعديل</string>
+    <string name="send_now">إرسال الآن</string>
+    <string name="suspicious_link_warning">تم رصد رابط مشبوه — تحقق قبل الفتح</string>
+    <string name="spam_warning">رسالة مزعجة أو مشبوهة محتملة</string>
+
+    <!-- حالات الرسالة وتقارير التسليم -->
+    <string name="status_sending">قيد الإرسال</string>
+    <string name="status_sent">أُرسلت</string>
+    <string name="status_failed">فشلت</string>
+    <string name="status_draft">مسودة</string>
+    <string name="delivery_delivered">وصلت</string>
+    <string name="delivery_pending">لم يصل التقرير</string>
+    <string name="delivery_failed">فشل التقرير</string>
+
+    <!-- إجراءات التحديد -->
+    <string name="selected_count">تم تحديد %1$d</string>
+    <string name="pin">تثبيت</string>
+    <string name="unpin">إلغاء التثبيت</string>
+    <string name="archive">أرشفة</string>
+    <string name="unarchive">إلغاء الأرشفة</string>
+    <string name="move_to_category">نقل إلى تصنيف</string>
+    <string name="mute">كتم</string>
+    <string name="unmute">إلغاء الكتم</string>
+    <string name="block_sender">حظر</string>
+    <string name="hide">إخفاء</string>
+    <string name="unhide">إظهار</string>
+    <string name="delete">حذف</string>
+    <string name="favorite">مفضلة</string>
+    <string name="remind_later">تذكير لاحقاً</string>
+    <string name="copy">نسخ</string>
+
+    <!-- أقسام الإعدادات -->
+    <string name="settings_appearance">المظهر والتخصيص</string>
+    <string name="settings_privacy">الخصوصية والأمان</string>
+    <string name="settings_notifications">الإشعارات والأصوات</string>
+    <string name="settings_hidden_box">الصندوق المخفي</string>
+    <string name="settings_categories">إدارة التصنيفات</string>
+    <string name="settings_sending">الرسائل والإرسال</string>
+    <string name="settings_delivery_reports">تقارير تسليم الرسائل</string>
+    <string name="settings_sim">شرائح SIM</string>
+    <string name="settings_blocking">الحظر والرسائل المزعجة</string>
+    <string name="settings_backup">النسخ الاحتياطي والاستعادة</string>
+    <string name="settings_about">حول التطبيق</string>
+
+    <!-- حول التطبيق -->
+    <string name="about_company">AMARIZE creative&amp;tech</string>
+    <string name="about_email">amarize07@gmail.com</string>
+    <string name="about_architecture_title">آلية التعامل مع الرسائل</string>
+    <string name="about_architecture_body">يعتمد AMARIZE Messages على التخزين المزدوج مع الحذف الآمن:\n\n• مزوّد النظام (Android Telephony Provider: content://sms و content://mms) هو المصدر الرسمي الوحيد للرسائل. كل رسالة واردة أو صادرة تُحفظ في النظام أولاً لتبقى محفوظة دائماً حتى لو تم حذف التطبيق.\n\n• قاعدة البيانات المحلية (Room) تحفظ نسخة متزامنة وسريعة مع ميزات التطبيق (التصنيفات، القواعد التلقائية، الصندوق الخفي، المفضلة، التذكيرات، الحظر، والإشعارات المخصصة) تحت قفل تزامن صارم.\n\n• حماية سلة المهملات: عند حذف أي رسالة أو محادثة أو تنظيف الرسائل القديمة، تُنقل إلى سلة المهملات فقط، ولا تُحذف من نظام أندرويد نهائياً إلا عند حذفها من داخل سلة المهملات أو تفريغ السلة.\n\n• لا يوجد حذف تلقائي للرسائل في التطبيق.\n\n• يتم فصل نوع الرسالة (TYPE) عن حالة تقرير التسليم (STATUS) تماماً حتى لا تعلق أي رسالة في حالة قيد الإرسال.</string>
+
+    <!-- البصمة والرمز -->
+    <string name="unlock_hidden_box">فتح الصندوق الخفي</string>
+    <string name="enter_pin">أدخل كلمة السر</string>
+    <string name="use_biometric">استخدام البصمة</string>
+    <string name="wrong_pin">كلمة السر غير صحيحة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="save">حفظ</string>
+    <string name="close">إغلاق</string>
+
+    <!-- التواريخ والتنقل -->
+    <string name="date_today">اليوم</string>
+    <string name="date_yesterday">أمس</string>
+    <string name="scroll_to_latest">العودة للأحدث</string>
+
+    <!-- قائمة الرسالة وتفاصيلها -->
+    <string name="select_all">تحديد الكل</string>
+    <string name="copy_text">نسخ النص</string>
+    <string name="select_text">تحديد النص</string>
+    <string name="forward">إعادة توجيه</string>
+    <string name="share">مشاركة</string>
+    <string name="star_message">تمييز بنجمة</string>
+    <string name="unstar_message">إزالة النجمة</string>
+    <string name="reminder">تذكير</string>
+    <string name="view_details">عرض التفاصيل</string>
+    <string name="message_details">تفاصيل الرسالة</string>
+    <string name="text_copied">تم نسخ النص</string>
+    <string name="detail_type">النوع</string>
+    <string name="detail_from_to">الرقم</string>
+    <string name="detail_date">التاريخ والوقت</string>
+    <string name="detail_status">الحالة</string>
+    <string name="message_type_sms">رسالة نصية (SMS)</string>
+    <string name="message_type_mms">رسالة وسائط (MMS)</string>
+    <string name="multi_select_mode">تحديد أكثر من رسالة</string>
+    <string name="starred_messages">الرسائل المفضلة</string>
+    <string name="no_starred_messages">لا توجد رسائل مفضلة بعد</string>
+    <string name="no_starred_messages_subtitle">اضغط على أي رسالة داخل المحادثة واختر تمييز بنجمة لحفظها هنا.</string>
+    <string name="search_in_chat">ابحث داخل المحادثة…</string>
+    <string name="previous_match">النتيجة السابقة</string>
+    <string name="next_match">النتيجة التالية</string>
+
+    <!-- قائمة الإضافة وجدولة الإرسال وجهات الاتصال -->
+    <string name="add_options">إضافة</string>
+    <string name="attachment">مرفق</string>
+    <string name="schedule_sending">جدولة الإرسال</string>
+    <string name="contacts">جهات الاتصال</string>
+    <string name="pick_contact">اختيار جهة اتصال</string>
+    <string name="search_contacts">ابحث في جهات الاتصال…</string>
+    <string name="no_contacts_found">لا توجد جهات اتصال (تأكد من صلاحية جهات الاتصال)</string>
+    <string name="scheduled_message_title">جدولة إرسال رسالة</string>
+    <string name="schedule_date">التاريخ</string>
+    <string name="schedule_time">الوقت</string>
+    <string name="schedule_confirm">جدولة</string>
+    <string name="schedule_future_error">يرجى اختيار تاريخ ووقت في المستقبل</string>
+    <string name="schedule_empty_error">أدخل نص الرسالة أو أرفق وسائط أولاً</string>
+    <string name="scheduled_banner_count">%1$d رسالة مجدولة</string>
+    <string name="scheduled_toast_saved">تمت جدولة الرسالة</string>
+    <string name="scheduled_for_time">مجدولة في %1$s</string>
+
+    <!-- التوجيه التلقائي وسجل التوجيه -->
+    <string name="auto_forward">التوجيه التلقائي</string>
+    <string name="auto_forward_dialog_title">التوجيه التلقائي للرسائل</string>
+    <string name="auto_forward_start_datetime">تاريخ وساعة البدء</string>
+    <string name="auto_forward_stop_datetime">تاريخ وساعة الإيقاف</string>
+    <string name="auto_forward_recipient">رقم المستلم</string>
+    <string name="auto_forward_note">عند الحفظ، عند وصول رسالة جديدة لهذه الدردشة سيتم إعادة توجيهها إلى الرقم الذي اخترته تلقائياً، ويمكنك إيقافه في أي وقت من هذه النافذة أو من الإعدادات.</string>
+    <string name="auto_forward_limit_note">الحدود الحالية: بحد أقصى %1$d رسالة لكل دردشة، وأقصى مدة %2$d شهر/أشهر.</string>
+    <string name="auto_forward_active_badge">التوجيه التلقائي مفعّل</string>
+    <string name="auto_forward_stop_button">إيقاف التوجيه</string>
+    <string name="auto_forward_saved_toast">تم تفعيل التوجيه التلقائي</string>
+    <string name="auto_forward_stopped_toast">تم إيقاف التوجيه التلقائي</string>
+    <string name="auto_forward_error_invalid_number">يرجى إدخال رقم مستلم صحيح</string>
+    <string name="auto_forward_error_same_number">لا يمكن اختيار نفس رقم هذه الدردشة كمستلم</string>
+    <string name="auto_forward_error_time_order">يجب أن يكون وقت الإيقاف بعد وقت البدء</string>
+    <string name="auto_forward_error_max_duration">الحد الأقصى للمدة المسموح بها هو %1$d شهر/أشهر</string>
+    <string name="choose_date">اختر التاريخ</string>
+    <string name="choose_time">اختر الوقت</string>
+    <string name="settings_auto_forward">التوجيه التلقائي</string>
+    <string name="settings_auto_forward_subtitle">%1$d دردشة نشطة</string>
+    <string name="settings_forwarding_history">سجل التوجيه</string>
+    <string name="settings_forwarding_history_subtitle">عرض جميع جهات المحادثات وتفاصيل التوجيه</string>
+    <string name="auto_forward_max_messages_label">أقصى عدد رسائل للتوجيه للدردشة الواحدة</string>
+    <string name="auto_forward_max_duration_label">أقصى مدة للتوجيه التلقائي</string>
+    <string name="duration_1_month">شهر</string>
+    <string name="duration_2_months">شهرين</string>
+    <string name="duration_3_months">ثلاثة أشهر</string>
+    <string name="stop">إيقاف</string>
+    <string name="stop_all">إيقاف الكل</string>
+    <string name="remaining_days_hours">متبقي %1$d يوم و %2$d ساعة</string>
+    <string name="no_active_auto_forwards">لا توجد دردشات مفعّل لها التوجيه التلقائي</string>
+    <string name="no_forwarding_history">لا يوجد سجل توجيه بعد</string>
+    <string name="forwarding_details_title">تفاصيل التوجيه</string>
+    <string name="detail_started_at">متى تم البدء</string>
+    <string name="detail_remaining_time">الوقت المتبقي</string>
+    <string name="detail_stopped_at">متى تم الإيقاف</string>
+    <string name="detail_forwarded_count">عدد الرسائل التي تم توجيهها</string>
+    <string name="detail_forwarded_to">لمن تم التوجيه</string>
+    <string name="status_active">نشط</string>
+    <string name="status_still_running">لا يزال نشطاً</string>
+    <string name="reason_user_stopped">تم الإيقاف يدوياً</string>
+    <string name="reason_expired">انتهت المدة المحددة</string>
+    <string name="reason_limit_reached">وصل للحد الأقصى للرسائل</string>
+    <string name="reason_all_stopped">تم الإيقاف عبر إيقاف الكل</string>
+    <string name="messages_forwarded_progress">%1$d / %2$d رسالة</string>
+
+    <!-- خيارات الرسالة الفاشلة والمسودات وتنبيهات الفشل -->
+    <string name="resend">إعادة إرسال</string>
+    <string name="edit">تعديل</string>
+    <string name="failed_message_options">خيارات الرسالة الفاشلة</string>
+    <string name="draft_prefix">[مسودة]</string>
+    <string name="failed_prefix">فشلت:</string>
+    <string name="notification_send_failed_title">لم يتم إرسال الرسالة</string>
+    <string name="notification_send_failed_body">فشل إرسال الرسالة إلى %1$s. اضغط للمراجعة أو إعادة المحاولة.</string>
+    <string name="status_received">مستلمة</string>
+    <string name="new_message_to_hint">إلى (الاسم أو رقم الهاتف)</string>
+    <string name="add_recipient">إضافة مستلم</string>
+    <string name="remove_recipient">إزالة مستلم</string>
+    <string name="add_number_option">إضافة \"%1$s\"</string>
+    <string name="mms_attachment_selected">تم إرفاق وسائط MMS</string>
+    <string name="clear_attachment">إزالة المرفق</string>
+    <string name="sent_to_multiple_toast">تم الإرسال إلى %1$d مستلمين</string>
+    <string name="sent_partial_multiple_toast">تم الإرسال إلى %1$d من أصل %2$d مستلمين</string>
+    <string name="recipients_count_label">تم تحديد %1$d مستلمين</string>
+
+    <!-- الإشعارات -->
+    <string name="notification_action_reply">رد</string>
+    <string name="notification_action_mark_read">وضع كمقروء</string>
+    <string name="notification_private_message_title">رسالة خاصة جديدة</string>
+    <string name="notification_hidden_content_body">تم استلام رسالة جديدة</string>
+    <string name="notification_reminder_title">تذكير: %1$s</string>
+    <string name="channel_messages_name">الرسائل</string>
+    <string name="channel_silent_name">الرسائل المكتومة والصامتة</string>
+    <string name="channel_reminders_name">تذكيرات الرسائل</string>
+    <string name="channel_failed_name">الرسائل الفاشلة</string>
+    <string name="channel_custom_name">تنبيه مخصص للرسائل</string>
+
+    <!-- الإعدادات والشاشات الفرعية -->
+    <string name="back">رجوع</string>
+    <string name="theme_mode">وضع المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="accent_color">لون التطبيق المميز</string>
+    <string name="font_size">حجم الخط</string>
+    <string name="font_small">صغير</string>
+    <string name="font_normal">عادي</string>
+    <string name="font_large">كبير</string>
+    <string name="font_extra_large">كبير جداً</string>
+    <string name="language_direction">اللغة والاتجاه</string>
+    <string name="privacy_lockscreen_preview">معاينة الرسائل على شاشة القفل</string>
+    <string name="privacy_otp_detection">التعرف على رمز التحقق والنسخ السريع</string>
+    <string name="privacy_suspicious_link">تحذير الروابط المشبوهة</string>
+    <string name="privacy_spam_detection">كشف الرسائل المزعجة</string>
+    <string name="notif_global">الإشعارات العامة</string>
+    <string name="notif_vibrate">الاهتزاز عند التنبيه</string>
+    <string name="notif_unread_counters">عرض عداد الرسائل غير المقروءة</string>
+    <string name="notif_preview_text">عرض نص المعاينة في الإشعار</string>
+    <string name="notif_global_tone">النغمة العامة</string>
+    <string name="notif_sender_tones">نغمات المرسلين (%1$d)</string>
+    <string name="hidden_enable">تفعيل الصندوق المخفي</string>
+    <string name="hidden_show_in_bar">إظهار الصندوق المخفي في شريط التصنيفات</string>
+    <string name="hidden_bar_hint">مخفي من الشريط الرئيسي: اضغط على اسم التطبيق 3 مرات في الشريط العلوي للفتح.</string>
+    <string name="hidden_pin_lock">قفل بكلمة سر (PIN)</string>
+    <string name="hidden_biometric_unlock">الفتح بالبصمة</string>
+    <string name="hidden_rename_button">تعديل الاسم (%1$s)</string>
+    <string name="hidden_open_vault">فتح الصندوق</string>
+    <string name="settings_categories_subtitle">إنشاء، ترتيب، ألوان، قواعد تلقائية واستثناء المرسلين</string>
+    <string name="sending_delay_toggle">تأخير الإرسال (للتراجع قبل الإرسال)</string>
+    <string name="sending_delay_duration">مدة التأخير</string>
+    <string name="seconds_short">%1$d ث</string>
+    <string name="auto_reply_title">الرد التلقائي</string>
+    <string name="auto_reply_active_status">مفعّل • فترة الانتظار %1$d د</string>
+    <string name="status_disabled">معطّل</string>
+    <string name="status_on">مفعّل</string>
+    <string name="status_off">متوقف</string>
+    <string name="configure">إعداد</string>
+    <string name="delivery_reports_toggle">طلب تقارير تسليم الرسائل (SMS)</string>
+    <string name="delivery_reports_hint">يعرض حالة تسليم الشبكة بشكل منفصل عن حالة الإرسال عندما تدعمها شركة الاتصالات.</string>
+    <string name="sim_single_active">شريحة واحدة / الشريحة الافتراضية للنظام</string>
+    <string name="sim_system_default">السؤال / افتراضي النظام</string>
+    <string name="blocking_subtitle">%1$d مرسل محظور</string>
+    <string name="backup_subtitle">نسخ احتياطي منفصل للرسائل (XML) وإعدادات التطبيق (JSON)</string>
+    <string name="set_hidden_pin_title">تعيين رمز الصندوق المخفي</string>
+    <string name="pin_hint_4_digits">الرمز (4 أرقام أو أكثر)</string>
+    <string name="rename_hidden_box_title">تغيير اسم الصندوق المخفي</string>
+    <string name="auto_reply_dialog_title">إعدادات الرد التلقائي</string>
+    <string name="auto_reply_enable_switch">تفعيل الرد التلقائي</string>
+    <string name="auto_reply_message_label">نص رسالة الرد</string>
+    <string name="auto_reply_cooldown_label">أقل مدة بين الردود للمرسل (بالدقائق)</string>
+    <string name="auto_reply_schedule_switch">تحديد ساعات العمل فقط</string>
+    <string name="auto_reply_start_hour_label">ساعة البدء (0-23)</string>
+    <string name="auto_reply_end_hour_label">ساعة الانتهاء (0-23)</string>
+    <string name="block_input_hint">الرقم أو اسم المرسل</string>
+    <string name="block_action">حظر</string>
+    <string name="unblock_action">إلغاء الحظر</string>
+    <string name="sender_overrides_title">تخصيص إشعارات المرسلين</string>
+    <string name="sender_overrides_empty">لا توجد إشعارات مخصصة بعد. افتح أي محادثة واضغط على أيقونة الجرس لتخصيص نغمتها أو كتمها.</string>
+    <string name="sender_override_muted">مكتوم</string>
+    <string name="sender_override_custom">تنبيه مخصص</string>
+    <string name="remove_override">إزالة التخصيص</string>
+
+    <!-- النسخ الاحتياطي والاستعادة -->
+    <string name="backup_xml_title">1. النسخ الاحتياطي للرسائل (XML)</string>
+    <string name="backup_xml_description">تصدير واستيراد يدوي لرسائل SMS وMMS بصيغة &lt;smses&gt; القياسية المتوافقة مع SMS Backup &amp; Restore. تتم الاستعادة إلى مزوّد النظام مع منع التكرار، وتشمل الرسائل فقط.</string>
+    <string name="backup_export_xml">تصدير XML</string>
+    <string name="backup_import_xml">استيراد XML</string>
+    <string name="backup_json_title">2. النسخ الاحتياطي لإعدادات التطبيق (JSON)</string>
+    <string name="backup_json_description">نسخ احتياطي منفصل للتصنيفات والقواعد التلقائية والإشعارات المخصصة والمظهر والردود السريعة وبصمات HMAC للرسائل المخفية والمثبتة دون تضمين نصوص الرسائل أو الأرقام.</string>
+    <string name="backup_export_json">تصدير JSON</string>
+    <string name="backup_import_json">استيراد JSON</string>
+    <string name="backup_xml_exported">تم تصدير %1$d رسالة SMS/MMS إلى ملف XML.</string>
+    <string name="backup_xml_export_failed">فشل تصدير XML: %1$s</string>
+    <string name="backup_xml_invalid">ملف XML غير صالح</string>
+    <string name="backup_json_exported">تم تصدير إعدادات التطبيق JSON مع التحقق SHA-256.</string>
+    <string name="backup_json_export_failed">فشل تصدير الإعدادات: %1$s</string>
+    <string name="backup_json_invalid">ملف الإعدادات غير صالح أو تالف</string>
+    <string name="restore_xml_title">استعادة رسائل XML</string>
+    <string name="restore_xml_verified">تم التحقق من ملف XML: %1$d SMS، %2$d MMS.</string>
+    <string name="restore_sms_option">استعادة SMS (%1$d)</string>
+    <string name="restore_mms_option">استعادة MMS (%1$d)</string>
+    <string name="restore_now">استعادة الآن</string>
+    <string name="restore_xml_done">تمت استعادة %1$d SMS و %2$d MMS، وتخطي %3$d رسالة مكررة.</string>
+    <string name="restore_config_title">استعادة إعدادات التطبيق</string>
+    <string name="restore_config_verified">تم التحقق من سلامة الملف (SHA-256 ✓)</string>
+    <string name="restore_cats_rules_option">التصنيفات والقواعد (%1$d / %2$d)</string>
+    <string name="restore_notifs_option">إشعارات المرسلين المخصصة (%1$d)</string>
+    <string name="restore_appearance_option">المظهر والإرسال والإعدادات العامة</string>
+    <string name="restore_flags_option">التثبيت والأرشفة والإخفاء (%1$d)</string>
+    <string name="restore_selected">استعادة المحدد</string>
+    <string name="restore_config_done">تمت استعادة إعدادات التطبيق بنجاح.</string>
+    <string name="restore_error_msg">خطأ في الاستعادة: %1$s</string>
+
+    <!-- التصنيفات والصندوق المخفي -->
+    <string name="category_new">تصنيف جديد</string>
+    <string name="category_edit">تعديل التصنيف</string>
+    <string name="category_subcategory_of">تصنيف فرعي من %1$s</string>
+    <string name="category_alerts_on">التنبيهات مفعّلة</string>
+    <string name="category_alerts_muted">التنبيهات مكتومة</string>
+    <string name="category_add_rule">+ قاعدة تلقائية</string>
+    <string name="category_excluded_title">المرسلون المستثنون (تجاوز القواعد التلقائية)</string>
+    <string name="category_excluded_hint">رقم الهاتف أو اسم المرسل</string>
+    <string name="category_exclude_action">استثناء</string>
+    <string name="category_delete_title">حذف \"%1$s\"؟</string>
+    <string name="category_delete_body">لن يتم حذف أي رسائل أو محادثات. ستعود المحادثات الموجودة في هذا التصنيف إلى الكل أو التصنيف الرئيسي بأمان.</string>
+    <string name="category_name_label">اسم التصنيف</string>
+    <string name="category_color_label">اللون</string>
+    <string name="category_parent_label">التصنيف الرئيسي (اختياري)</string>
+    <string name="category_parent_none">بدون</string>
+    <string name="category_notif_enabled">تفعيل الإشعارات</string>
+    <string name="category_show_badge">عرض عداد غير المقروء</string>
+    <string name="category_show_content">عرض المحتوى في التنبيهات</string>
+    <string name="category_custom_tone">نغمة إشعار مخصصة</string>
+    <string name="category_custom_tone_set">تم تعيين نغمة مخصصة ✓</string>
+    <string name="category_rule_title">قاعدة تلقائية لـ %1$s</string>
+    <string name="rule_type_number">رقم</string>
+    <string name="rule_type_sender_id">اسم المرسل</string>
+    <string name="rule_type_text">نص الرسالة</string>
+    <string name="rule_pattern_label">قيمة المطابقة / كلمة مفتاحية</string>
+    <string name="rule_apply_existing">تطبيق على المحادثات الحالية</string>
+    <string name="hidden_chats_tab">الدردشات المخفية (%1$d)</string>
+    <string name="hidden_chats_empty">لا توجد محادثات مخفية</string>
+    <string name="hidden_messages_empty">لا توجد رسائل مخفية بشكل فردي</string>
+    <string name="restore_action">استعادة</string>
+
+    <!-- شريط حجم الخط -->
+    <string name="font_size_preview_sample">مرحباً، هذا نص تجريبي لحجم الرسائل — Sample text</string>
+    <string name="font_size_reset">افتراضي</string>
+    <string name="font_size_percent">%1$d%%</string>
+
+    <!-- إحصائيات النسخ الاحتياطي -->
+    <string name="backup_stats_title">ملخص الرسائل الحالي</string>
+    <string name="backup_total_messages">إجمالي الرسائل</string>
+    <string name="backup_total_conversations">إجمالي المحادثات</string>
+    <string name="backup_stats_subtitle">%1$d رسالة • %2$d محادثة</string>
+    <string name="backup_trash_note">توجد %1$d رسالة حالياً في سلة المهملات</string>
+
+    <!-- خيارات الحذف وسلة المهملات والرسائل القديمة -->
+    <string name="settings_delete_options">خيارات الحذف</string>
+    <string name="trash_title">سلة المهملات</string>
+    <string name="trash_subtitle">%1$d رسالة في سلة المهملات</string>
+    <string name="trash_count_subtitle">%1$d رسالة</string>
+    <string name="trash_notice_banner">تبقى الرسائل هنا بأمان ولا تُحذف من النظام إلا عند حذفها نهائياً أو تفريغ سلة المهملات.</string>
+    <string name="trash_empty_title">سلة المهملات فارغة</string>
+    <string name="trash_empty_subtitle">تُحفظ الرسائل المحذوفة والرسائل القديمة المنظّفة يدوياً هنا لتتمكن من استعادتها أو تصديرها في أي وقت.</string>
+    <string name="trash_export_xml">تصدير سلة المهملات (XML)</string>
+    <string name="trash_export_success">تم تصدير %1$d رسالة من سلة المهملات إلى ملف XML.</string>
+    <string name="trash_restore_all">استعادة الكل</string>
+    <string name="trash_restored_toast">تمت استعادة %1$d رسالة</string>
+    <string name="trash_empty">تفريغ سلة المهملات</string>
+    <string name="trash_delete_permanently">حذف نهائي</string>
+    <string name="trash_empty_warning_title">تفريغ سلة المهملات نهائياً؟</string>
+    <string name="trash_empty_warning_body">سيتم حذف %1$d رسالة نهائياً من التطبيق ومن نظام أندرويد ولا يمكن التراجع عن ذلك.\n\nننصح بشدة بتصدير نسخة احتياطية XML من سلة المهملات أولاً.</string>
+    <string name="trash_export_first">تصدير XML أولاً</string>
+    <string name="trash_empty_confirm">تفريغ نهائي</string>
+    <string name="trash_delete_selected_title">حذف المحدد نهائياً؟</string>
+    <string name="trash_delete_selected_body">سيتم حذف %1$d رسالة محددة نهائياً من التطبيق ومن النظام ولا يمكن التراجع عن ذلك.</string>
+    <string name="trash_deleted_permanently_toast">تم حذف %1$d رسالة نهائياً</string>
+    <string name="moved_to_trash_toast">تم النقل إلى سلة المهملات</string>
+    <string name="old_messages_section">الرسائل القديمة</string>
+    <string name="old_messages_no_auto_note">تُنقل الرسائل المحذوفة هنا إلى سلة المهملات بأمان. لا يدعم التطبيق الحذف التلقائي للرسائل.</string>
+    <string name="delete_by_year">حذف الرسائل بحسب السنة</string>
+    <string name="delete_by_year_subtitle">اختر سنة محددة لنقل رسائلها إلى سلة المهملات</string>
+    <string name="delete_by_year_dialog_title">اختر السنة</string>
+    <string name="delete_by_year_empty">لا توجد رسائل متاحة للتصفية حسب السنة.</string>
+    <string name="year_message_count">%1$d — %2$d رسالة</string>
+    <string name="delete_by_year_confirm_title">نقل رسائل سنة %1$d إلى سلة المهملات؟</string>
+    <string name="delete_by_year_confirm_body">سيتم نقل %1$d رسالة من سنة %2$d إلى سلة المهملات، ويمكنك استعادتها أو تصديرها لاحقاً.</string>
+    <string name="delete_older_than_latest_label">حذف الرسائل الأقدم من آخر:</string>
+    <string name="keep_latest_option">%1$d رسالة</string>
+    <string name="delete_older_confirm_title">الاحتفاظ بآخر %1$d رسالة فقط؟</string>
+    <string name="delete_older_confirm_body">سيتم نقل %1$d رسالة أقدم إلى سلة المهملات، وتبقى أحدث %2$d رسالة كما هي.</string>
+    <string name="no_older_messages_toast">عدد رسائلك %1$d أو أقل — لا توجد رسائل أقدم لنقلها.</string>
+    <string name="moved_count_to_trash_toast">تم نقل %1$d رسالة إلى سلة المهملات</string>
+    <string name="move_to_trash_action">نقل للسلة</string>
+
+    <!-- الحظر والرسائل المزعجة (بمنطق سامسونج) -->
+    <string name="blocked_contacts_title">جهات الاتصال المحظورة</string>
+    <string name="blocked_contacts_subtitle">%1$d رقم محظور</string>
+    <string name="blocked_contacts_empty">لا توجد جهات اتصال محظورة</string>
+    <string name="blocked_messages_title">الرسائل والمحادثات المحظورة</string>
+    <string name="blocked_messages_subtitle">%1$d محادثة • %2$d رسالة</string>
+    <string name="blocked_tab_conversations">المحادثات (%1$d)</string>
+    <string name="blocked_tab_messages">الرسائل (%1$d)</string>
+    <string name="blocked_conversations_empty">لا توجد محادثات محظورة</string>
+    <string name="blocked_messages_empty">لا توجد رسائل محظورة</string>
+    <string name="blocked_restored_toast">تمت الاستعادة وإلغاء الحظر</string>
+    <string name="blocked_unblocked_toast">تم إلغاء حظر المرسل</string>
+
+    <!-- حول التطبيق: تعليمات الاستخدام -->
+    <string name="about_architecture_short">آلية التعامل مع الرسائل</string>
+    <string name="usage_guide_title">تعليمات الاستخدام</string>
+    <string name="usage_guide_body">• التصنيفات والقواعد التلقائية: أنشئ تصنيفات مخصصة بالألوان وأضف قواعد تلقائية حسب الرقم أو اسم المرسل أو نص الرسالة. اضغط مطولاً على أي محادثة في الرئيسية لنقلها يدوياً.\n\n• الصندوق المخفي: فعّله من الإعدادات لقفل المحادثات الخاصة بكلمة سر أو البصمة. عند إخفائه من شريط الرئيسية يمكنك فتحه بالضغط 3 مرات على اسم التطبيق في الأعلى.\n\n• تأخير وجدولة الإرسال: فعّل تأخير الإرسال للتراجع عن الرسالة قبل إرسالها، أو اضغط زر (+) داخل المحادثة لجدولة رسالة في وقت لاحق.\n\n• التوجيه التلقائي: من قائمة أي محادثة يمكنك توجيه الرسائل الواردة الجديدة إلى رقم آخر ضمن الحدود والمدة التي تختارها. وتتم إدارة كل إعداداته وسجله من بطاقة واحدة في الإعدادات.\n\n• الحظر والرسائل المزعجة: يتوفر خياران منفصلان: جهات الاتصال المحظورة، والرسائل والمحادثات المحظورة حيث يمكنك تحديد العناصر لاستعادتها أو إلغاء حظر المرسل أو حذفها إلى سلة المهملات.\n\n• سلة المهملات والرسائل القديمة: أي حذف عادي أو تنظيف للرسائل القديمة (حسب السنة أو الأقدم من آخر 1000/3000/5000 رسالة) ينقل الرسائل إلى سلة المهملات أولاً، ومن هناك يمكنك الاستعادة أو التصدير بصيغة XML أو الحذف النهائي.\n\n• النسخ الاحتياطي والاستعادة: صدّر واستورد الرسائل بصيغة XML القياسية، وإعدادات التطبيق بشكل منفصل بصيغة JSON محمية بالتحقق SHA-256.\n\n• البحث المتقدم ورموز التحقق (OTP): فعّل كشف رمز التحقق من الخصوصية لنسخه بضغطة واحدة، واستخدم البحث المتقدم للتصفية حسب المرسل أو التصنيف أو التاريخ أو المرفقات أو الروابط أو حالة القراءة.</string>
+
+    <!-- تصدير التصنيف XML ومحدد المرسلين الموحّد -->
+    <string name="category_export_xml">تصدير XML</string>
+    <string name="category_export_xml_success">تم تصدير %1$d رسالة من تصنيف \"%2$s\" إلى ملف XML.</string>
+    <string name="category_export_xml_empty">لا توجد رسائل في تصنيف \"%1$s\" لتصديرها.</string>
+    <string name="rule_type_sender">اسم أو رقم المرسل</string>
+    <string name="rule_sender_search_hint">اكتب اسم/رقم المرسل أو اختر من الجهات</string>
+    <string name="rule_add_manual_sender">إضافة \"%1$s\"</string>
+    <string name="rule_no_matching_senders">لا توجد جهات اتصال أو مرسلين مطابقين</string>
+
+    <!-- إضافات الصندوق المخفي -->
+    <string name="hidden_ringtone_button">نغمة الصندوق الخفي</string>
+    <string name="hidden_ringtone_set">تم تعيين نغمة الصندوق الخفي ✓</string>
+    <string name="hidden_ringtone_clear">إعادة تعيين النغمة</string>
+    <string name="hidden_show_preview">عرض نص المعاينة في الإشعار</string>
+    <string name="hidden_disable_confirm_title">إلغاء تفعيل الصندوق الخفي؟</string>
+    <string name="hidden_disable_confirm_body">عند إلغاء تفعيل الصندوق الخفي ستعود %1$d محادثة مخفية و %2$d رسالة مخفية للظهور بشكل طبيعي.</string>
+    <string name="hidden_disable_confirm_action">إلغاء التفعيل وإظهار الكل</string>
+    <string name="hidden_unhidden_toast">تم إلغاء تفعيل الصندوق الخفي وإظهار %1$d محادثة و %2$d رسالة</string>
+</resources>

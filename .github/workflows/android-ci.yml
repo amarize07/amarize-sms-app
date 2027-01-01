@@ -1,0 +1,96 @@
+name: Android CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build & Unit Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Accept Android SDK Licenses
+        run: |
+          SDKMANAGER=$(find "${ANDROID_HOME}/cmdline-tools" -name sdkmanager 2>/dev/null | head -n 1)
+          if [ -n "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          fi
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Ensure Debug Keystore Exists for CI
+        run: |
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v -keystore debug.keystore \
+              -storepass android -alias androiddebugkey -keypass android \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Grant Execute Permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Prepare Release Signing Keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          SECRET_STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          SECRET_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          KEYSTORE_FILE="${GITHUB_WORKSPACE}/my-upload-key.jks"
+          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$SECRET_STORE_PASSWORD" ] && [ -n "$SECRET_KEY_PASSWORD" ]; then
+            echo "Using permanent release keystore from GitHub Secrets."
+            printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > "$KEYSTORE_FILE"
+            test -s "$KEYSTORE_FILE"
+            {
+              echo "KEYSTORE_PATH=${KEYSTORE_FILE}"
+              echo "STORE_PASSWORD=${SECRET_STORE_PASSWORD}"
+              echo "KEY_PASSWORD=${SECRET_KEY_PASSWORD}"
+            } >> "$GITHUB_ENV"
+          elif [ -z "$KEYSTORE_BASE64" ] && [ -z "$SECRET_STORE_PASSWORD" ] && [ -z "$SECRET_KEY_PASSWORD" ]; then
+            echo "::warning::Release signing secrets not set. Generating a temporary keystore (signature changes each run; uninstall previous build before updating)."
+            TEMP_PASS="$(openssl rand -hex 16)"
+            echo "::add-mask::${TEMP_PASS}"
+            rm -f "$KEYSTORE_FILE"
+            keytool -genkeypair -noprompt -keystore "$KEYSTORE_FILE" \
+              -storepass "$TEMP_PASS" -alias upload -keypass "$TEMP_PASS" \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=AMARIZE Messages Temp,O=AMARIZE,C=US"
+            {
+              echo "KEYSTORE_PATH=${KEYSTORE_FILE}"
+              echo "STORE_PASSWORD=${TEMP_PASS}"
+              echo "KEY_PASSWORD=${TEMP_PASS}"
+            } >> "$GITHUB_ENV"
+          else
+            echo "::error::Incomplete release signing secrets. Set all of KEYSTORE_BASE64, STORE_PASSWORD, and KEY_PASSWORD — or leave all three unset to use a temporary keystore."
+            exit 1
+          fi
+
+      - name: Run Unit Tests
+        run: ./gradlew :app:testDebugUnitTest
+
+      - name: Build Release APK
+        run: ./gradlew :app:assembleRelease
+
+      - name: Run Android Lint
+        run: ./gradlew :app:lintDebug
+
+      - name: Upload Release APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: amarize-messages-release-apk
+          path: app/build/outputs/apk/release/app-release.apk

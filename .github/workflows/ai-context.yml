@@ -1,0 +1,56 @@
+name: Generate AI Context
+
+on:
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Prepare output folder
+        run: mkdir -p ai-context
+
+      # 1) build-ai-context: توجيه المخرجات إلى ai-context/
+      - name: Run build-ai-context
+        run: |
+          pip install build-ai-context
+          baic . --non-interactive --categories java_kotlin android \
+            --output-dir ./ai-context \
+            --exclude-paths build .gradle .git .github ai-context \
+            --project-overview
+
+      # 2) my-dev-kit: توجيه المخرجات إلى ai-context/my-dev-kit (غير مخفي)
+      - name: Run my-dev-kit
+        run: |
+          npx @dailephd/my-dev-kit index \
+            --root . \
+            --src app/src \
+            --out ai-context/my-dev-kit \
+            --json || true
+
+      # 3) التحقق: هذه الخطوة ستطبع الملفات في سجل التشغيل
+      - name: Verify generated files
+        run: |
+          echo "=== ai-context tree ==="
+          find ai-context -type f -printf "%p (%s bytes)\n" || true
+
+      # 4) الرفع من المسار الصحيح
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-context-files
+          path: ai-context/
+          if-no-files-found: error   # سيفشل بوضوح إذا لم يجد شيئًا
+          retention-days: 5

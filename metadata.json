@@ -1,0 +1,6 @@
+{
+  "name": "AMARIZE Messages",
+  "description": "Full-featured Android SMS & MMS messaging app inspired by Samsung One UI 6 with advanced categories, multi-level notifications, hidden vault, dual backup & restore, and smart message tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
